@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Tube-Bee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero">
+        <div class="parallax-bg"></div>
+        <h1>MyTube Player</h1>
+    </div>
+    
+
+    <div class="container">
+
+        <!-- MAIN -->
+        <div class="main">
+            <button class="toggle-btn" onclick="toggleSidebar()">Toggle Sidebar</button>
+            
+            <div class="video-wrapper">
+                <video id="video" controls>
+                    <source src="media/ampol.mp4" type="video/mp4">
+                </video>
+            </div>
+    
+            <div class="info" id="status">Status: Paused</div>
+            <div class="info" id="volume">Volume: 100%</div>
+    
+            <div class="log" id="logBox">
+                Event log:<br>
+            </div>
+        </div>
+    
+        <!-- SIDEBAR -->
+        <div class="sidebar" id="sidebar">
+            <h3>Suggested Videos</h3>
+            <ul>
+                <button onclick="playVideo('media/ampol.mp4')">
+                    Ampol
+                </button><br>
+                <button onclick="playVideo('media/jepoy.mp4')">
+                    Legendary Jepoy Dizon
+                </button><br>
+                <button onclick="playVideo('media/mason.mp4')">
+                    Mason ako ****
+                </button><br>
+            </ul>
+        </div>
+    
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
